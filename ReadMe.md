@@ -9,8 +9,6 @@ Automation businesses and enterprises constantly receive unstructured documents 
 
 **Guardrail-Crunch** solves this by wrapping a non-deterministic AI model inside a deterministic validation and correction pipeline. It ingests a document (image, PDF, or plain text), extracts structured data using Gemini 2.5 Flash, strictly validates that data against a JSON Schema, and automatically attempts self-correction if validation fails. If the AI still can't produce valid data after a limited number of attempts, the system stops and hands off a clear report to a human — instead of silently saving bad data.
 
----
-
 ## 🎖️ Key Concepts Demonstrated
 
 This project explicitly implements three core concepts required by the hackathon evaluation criteria:
@@ -28,8 +26,6 @@ The project features a command-line interface allowing the operator to:
 
 ### 3. Deployability (Documentation)
 Guardrail-Crunch is built as a decoupled, headless microservice with no UI dependencies. Core logic is separated from the CLI entry point, meaning it could be wrapped in a lightweight API (e.g., Flask/FastAPI) or run as a scheduled batch job without architectural changes. Configuration is handled entirely through environment variables (`.env`), and dependencies are explicitly pinned in `requirements.txt` for reproducibility.
-
----
 
 ## 🏗️ Architecture
             [ Document Image / PDF / Text / Typed Input ]
@@ -62,8 +58,6 @@ Guardrail-Crunch is built as a decoupled, headless microservice with no UI depen
                               🚨 ESCALATION: Human-readable
                               Markdown report generated for
                               manual review — no bad data saved
-
----
 
 ## ⚙️ Local Installation & Setup
 
